@@ -31,6 +31,11 @@ jobs:
           java-version: '11'
           cache: maven
 
+      - name: Set up Maven
+        uses: stCarolas/setup-maven@v5
+        with:
+          maven-version: 3.9.9
+
       - name: Run sample web test on BrowserStack
         env:
           BROWSERSTACK_USERNAME: ${{ inputs.username }}
